@@ -30,36 +30,7 @@ This app allows users to create, update, filter, and delete tasks with category 
 
 ---
 
-## 🧩 Project Structure
-
-TodoApp/
-│
-├── Controllers/
-│ ├── HomeController.cs
-│ ├── TodoController.cs
-│
-├── Models/
-│ ├── TodoItem.cs
-│ ├── Category.cs
-│ ├── Status.cs
-│ ├── Filters.cs
-│
-├── Data/
-│ └── TodoContext.cs
-│
-├── Views/
-│ ├── Todo/
-│ ├── Shared/
-│
-├── wwwroot/
-│ ├── css/
-│ ├── js/
-│
-├── appsettings.json
-├── Program.cs
-├── TodoApp.csproj
-└── README.md
-
+ 
 
 ### 1️⃣ Prerequisites
 Make sure you have the following installed:
@@ -72,5 +43,5 @@ Make sure you have the following installed:
 ### 2️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/TodoApp.git
+git clone  https://github.com/rakeshmadasu24/Tasks-Management-App
 cd TodoApp
